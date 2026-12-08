@@ -1,0 +1,12 @@
+{
+  "name": "paper-diff",
+  "displayName": "Paper Diff",
+  "description": "Fast, clean LaTeX PDF diffs with 300-DPI smart paragraph crops and page-budget auditing",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jingsheng Yan"
+  },
+  "repository": "https://github.com/ShadowNearby/paper-diff",
+  "license": "MIT",
+  "keywords": ["latex", "latexdiff", "pdf", "academic", "paper", "diff"]
+}

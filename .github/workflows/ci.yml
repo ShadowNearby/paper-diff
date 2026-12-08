@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install TeX Live, latexdiff, and Poppler
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            texlive-latex-base \
+            texlive-latex-recommended \
+            texlive-latex-extra \
+            texlive-xetex \
+            texlive-luatex \
+            latexdiff \
+            poppler-utils \
+            fonts-dejavu-core
+
+      - name: Install paper-diff (with Pillow)
+        run: pip install -e ".[images]"
+
+      - name: Run doctor & end-to-end tests
+        run: |
+          paper-diff --version
+          paper-diff doctor
+          python3 -m unittest discover -s tests -v

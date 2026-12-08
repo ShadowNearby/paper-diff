@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paper-diff"
+version = "0.1.0"
+description = "Fast, clean LaTeX PDF diffs with 300-DPI smart paragraph crops and page-budget auditing"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Jingsheng Yan" }]
+keywords = ["latex", "latexdiff", "pdf", "academic", "paper", "cli", "claude-code", "cursor"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Text Processing :: Markup :: LaTeX",
+]
+
+[project.optional-dependencies]
+images = ["Pillow>=9.0"]
+
+[project.urls]
+Homepage = "https://github.com/ShadowNearby/paper-diff"
+Repository = "https://github.com/ShadowNearby/paper-diff"
+Issues = "https://github.com/ShadowNearby/paper-diff/issues"
+
+[project.scripts]
+paper-diff = "paper_diff.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["paper_diff*"]

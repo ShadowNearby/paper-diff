@@ -1,0 +1,15 @@
+{
+  "name": "paper-diff",
+  "description": "Fast LaTeX PDF diffs with 300-DPI smart paragraph crops and page-budget auditing for academic papers",
+  "owner": {
+    "name": "Jingsheng Yan",
+    "url": "https://github.com/ShadowNearby"
+  },
+  "plugins": [
+    {
+      "name": "paper-diff",
+      "source": "./",
+      "description": "Preview LaTeX paper edits as clean red/blue PDF diffs with auto-cropped 300-DPI PNGs and page-limit checks"
+    }
+  ]
+}
