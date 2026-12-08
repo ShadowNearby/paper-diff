@@ -23,8 +23,11 @@ jobs:
             texlive-latex-base \
             texlive-latex-recommended \
             texlive-latex-extra \
+            texlive-plain-generic \
+            texlive-fonts-recommended \
             texlive-xetex \
             texlive-luatex \
+            lmodern \
             latexdiff \
             poppler-utils \
             fonts-dejavu-core

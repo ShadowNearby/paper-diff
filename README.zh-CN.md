@@ -24,7 +24,7 @@
 - **TeXLive / MacTeX**：`latexdiff`、`pdflatex`（按需支持 `xelatex`、`lualatex`、`bibtex`、`biber`）
 - **Poppler**：`pdftotext`、`pdftoppm`、`pdfinfo`
   - macOS：`brew install poppler`
-  - Ubuntu/Debian：`sudo apt install poppler-utils latexdiff`
+  - Ubuntu/Debian：`sudo apt install poppler-utils latexdiff texlive-plain-generic`
 
 安装后随时可运行 `paper-diff doctor` 检查环境。
 

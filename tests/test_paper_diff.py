@@ -15,14 +15,18 @@ CLI_BIN = REPO_ROOT / "scripts" / "paper-diff"
 
 
 def run_cli(*args: str, cwd: Path, stdin_text: str | None = None, check: bool = True) -> subprocess.CompletedProcess[str]:
-    return subprocess.run(
+    r = subprocess.run(
         [sys.executable, str(CLI_BIN), *args],
         cwd=cwd,
         input=stdin_text,
         capture_output=True,
         text=True,
-        check=check,
     )
+    if check and r.returncode != 0:
+        raise AssertionError(
+            f"CLI failed (rc={r.returncode}): {args}\n--- STDOUT ---\n{r.stdout}\n--- STDERR ---\n{r.stderr}"
+        )
+    return r
 
 
 def has_cmd(name: str) -> bool:

@@ -24,7 +24,7 @@ Reviewing LaTeX diffs in raw `.tex` source is painful, and stock `latexdiff` / `
 - **TeXLive / MacTeX**: `latexdiff`, `pdflatex` (and optionally `xelatex`, `lualatex`, `bibtex`, `biber`)
 - **Poppler**: `pdftotext`, `pdftoppm`, `pdfinfo`
   - macOS: `brew install poppler`
-  - Ubuntu/Debian: `sudo apt install poppler-utils latexdiff`
+  - Ubuntu/Debian: `sudo apt install poppler-utils latexdiff texlive-plain-generic`
 
 Run `paper-diff doctor` anytime to verify your setup.
 
